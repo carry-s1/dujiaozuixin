@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="1000" fill="#000"/>
+  <defs>
+    <linearGradient id="wallFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wallFadeRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floorFade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".15"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".085"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dot" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset=".32" stop-color="#fff" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="quietCenter" cx="50%" cy="43%" r="48%">
+      <stop offset="0" stop-color="#000" stop-opacity=".98"/>
+      <stop offset=".42" stop-color="#000" stop-opacity=".78"/>
+      <stop offset=".72" stop-color="#000" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Side particle walls, matching the reference composition. -->
+  <g fill="none" stroke-linecap="round" stroke-width="1">
+    <g stroke="url(#wallFade)">
+      <path d="M0 170 690 702"/>
+      <path d="M0 225 690 702"/>
+      <path d="M0 278 690 702"/>
+      <path d="M0 330 690 702"/>
+      <path d="M0 384 690 702"/>
+      <path d="M0 438 690 702"/>
+      <path d="M0 492 690 702"/>
+      <path d="M0 548 690 702"/>
+      <path d="M0 604 690 702"/>
+      <path d="M0 660 690 702"/>
+      <path d="M0 716 690 702"/>
+    </g>
+    <g stroke="url(#wallFadeRight)">
+      <path d="M1600 170 910 702"/>
+      <path d="M1600 225 910 702"/>
+      <path d="M1600 278 910 702"/>
+      <path d="M1600 330 910 702"/>
+      <path d="M1600 384 910 702"/>
+      <path d="M1600 438 910 702"/>
+      <path d="M1600 492 910 702"/>
+      <path d="M1600 548 910 702"/>
+      <path d="M1600 604 910 702"/>
+      <path d="M1600 660 910 702"/>
+      <path d="M1600 716 910 702"/>
+    </g>
+  </g>
+
+  <!-- Floor grid starts low, leaving the QR zone clear. -->
+  <g fill="none" stroke="url(#floorFade)" stroke-linecap="round">
+    <path d="M0 742H1600"/>
+    <path d="M0 790H1600"/>
+    <path d="M0 846H1600"/>
+    <path d="M0 912H1600"/>
+    <path d="M0 990H1600"/>
+    <path d="M800 700 800 1000" stroke-opacity=".2"/>
+    <path d="M735 700 600 1000"/>
+    <path d="M865 700 1000 1000"/>
+    <path d="M666 700 390 1000"/>
+    <path d="M934 700 1210 1000"/>
+    <path d="M588 700 110 1000"/>
+    <path d="M1012 700 1490 1000"/>
+    <path d="M505 700 0 940"/>
+    <path d="M1095 700 1600 940"/>
+  </g>
+
+  <!-- Particles on both sides. -->
+  <g filter="url(#glow)" fill="url(#dot)">
+    <circle cx="80" cy="288" r="2.6" opacity=".64"/>
+    <circle cx="104" cy="384" r="3.2" opacity=".78"/>
+    <circle cx="154" cy="320" r="2.2" opacity=".6"/>
+    <circle cx="176" cy="456" r="2.5" opacity=".65"/>
+    <circle cx="218" cy="506" r="3.6" opacity=".72"/>
+    <circle cx="292" cy="402" r="2.4" opacity=".58"/>
+    <circle cx="312" cy="590" r="3.1" opacity=".7"/>
+    <circle cx="402" cy="520" r="2.8" opacity=".62"/>
+    <circle cx="492" cy="574" r="2.4" opacity=".52"/>
+    <circle cx="602" cy="642" r="2.1" opacity=".46"/>
+    <circle cx="88" cy="642" r="3.1" opacity=".72"/>
+    <circle cx="176" cy="745" r="2.7" opacity=".62"/>
+    <circle cx="306" cy="832" r="2.5" opacity=".56"/>
+    <circle cx="492" cy="910" r="2.3" opacity=".5"/>
+
+    <circle cx="1520" cy="288" r="2.6" opacity=".64"/>
+    <circle cx="1496" cy="384" r="3.2" opacity=".78"/>
+    <circle cx="1446" cy="320" r="2.2" opacity=".6"/>
+    <circle cx="1424" cy="456" r="2.5" opacity=".65"/>
+    <circle cx="1382" cy="506" r="3.6" opacity=".72"/>
+    <circle cx="1308" cy="402" r="2.4" opacity=".58"/>
+    <circle cx="1288" cy="590" r="3.1" opacity=".7"/>
+    <circle cx="1198" cy="520" r="2.8" opacity=".62"/>
+    <circle cx="1108" cy="574" r="2.4" opacity=".52"/>
+    <circle cx="998" cy="642" r="2.1" opacity=".46"/>
+    <circle cx="1512" cy="642" r="3.1" opacity=".72"/>
+    <circle cx="1424" cy="745" r="2.7" opacity=".62"/>
+    <circle cx="1294" cy="832" r="2.5" opacity=".56"/>
+    <circle cx="1108" cy="910" r="2.3" opacity=".5"/>
+  </g>
+
+  <!-- A few long bright traces, kept away from center. -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" filter="url(#glow)">
+    <path d="M0 278 180 455" stroke-opacity=".18"/>
+    <path d="M0 628 510 692" stroke-opacity=".14"/>
+    <path d="M1600 278 1420 455" stroke-opacity=".18"/>
+    <path d="M1600 628 1090 692" stroke-opacity=".14"/>
+  </g>
+
+  <!-- Quiet center for readable floating QR and text. -->
+  <rect width="1600" height="1000" fill="url(#quietCenter)"/>
+  <rect width="1600" height="1000" fill="#000" opacity=".18"/>
+</svg>
